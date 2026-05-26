@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Large datasets
+data/
+
+# Model checkpoints (avoid pushing large binary weight files to Git)
+models/*.pth
+
+# Local logs and training graphs
+logs/
+.pytest_cache/
+.DS_Store

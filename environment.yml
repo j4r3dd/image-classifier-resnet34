@@ -1,0 +1,32 @@
+name: image-classif
+channels:
+  - pytorch
+  - defaults
+  - conda-forge
+
+dependencies:
+  - python=3.10
+  - pip
+
+  # PyTorch (CPU build)
+  - pytorch::pytorch=2.6.0
+  - pytorch::torchvision=0.21.0
+  - pytorch::cpuonly
+
+  # Scientific stack
+  - numpy=1.26.4
+  - matplotlib=3.8.4
+  - scikit-learn=1.4.2
+  - Pillow=10.3.0
+  - seaborn=0.13.2
+  - tqdm=4.66.2
+
+  # Notebook
+  - jupyter=1.0.0
+  - ipywidgets=8.1.2
+
+  # pip-only packages
+  - pip:
+    - fastapi==0.111.0
+    - uvicorn[standard]==0.29.0
+    - python-multipart==0.0.9
